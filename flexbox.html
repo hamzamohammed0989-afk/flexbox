@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>flex</title>
+
+  <style>
+    body {
+      box-sizing: border-box;
+    }
+
+    h1 {
+      background-color: antiquewhite;
+      padding: 30px;
+      font-size: 60px;
+      text-align: center;
+    }
+
+    .container {
+      width: 100%;
+      border: 1px solid salmon;
+      display: flex;
+      justify-content: center;  
+      flex-wrap: wrap;
+      gap: 20px;
+      padding: 10px;
+    }
+
+    .card {
+      background-color: aquamarine;
+      padding: 26px;
+      flex-direction: row;
+      border: green solid;
+      margin: 10px;
+      border-radius: 15px;
+      flex: 1;
+      transition: transform 0.5s; 
+    }
+
+    .card img {
+      border: 1px;
+      border-radius: 15px;
+      width: 100%;
+      max-height: 300px;
+      object-fit: cover;
+    }
+
+    .card h3,
+    h4 {
+      text-align: center;
+      margin-top: 5px;
+      background-color: rgb(194, 244, 227);
+      padding: 7px;
+      margin-top: 1.5px;
+    }
+
+    .card:hover {
+      transform: scale(1.05);
+    }
+
+    @media (max-width: 768px) {
+      .card {
+        flex: 1 1 100%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>Barashada flex Box</h1>
+
+  <div class="container">
+
+    <div class="card">
+      <img src="WhatsApp Image 2026-06-28 at 6.45.34 PMx.jpeg" alt="">
+      <h3>Hamza Mohamed</h3>
+     
+    </div>
+
+    <div class="card">
+      <img src="WhatsApp Image 2026-06-28 at 6.45.34 PM.jpeg" alt="">
+      <h3>Mohamed Hussein</h3>
+     
+    </div>
+
+    <div class="card">
+      <img src="WhatsApp Image 2026-06-28 at 6.45.34 PM-1.jpeg" alt="">
+      <h3>Abdullahi Hudeyfa</h3>
+      
+    </div>
+
+  </div>
+
+</body>
+</html>
